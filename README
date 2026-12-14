@@ -1,0 +1,10 @@
+Class                Responsibility
+GameEngine           Any changes in the board
+AIPlayer             Smartness or Artificially Intelligent decision
+RuleEngine           Making sure that all the rules are followed in the game
+
+
+In GamePlayTest
+It is Readable
+But not Extensible because AIEngine logic can change in future and that will make the test fail.
+Right now AIEngine is just filling the cells starting from 00 whichever cell is empty

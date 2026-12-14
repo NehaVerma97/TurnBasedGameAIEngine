@@ -2,6 +2,8 @@ package org.example.boards;
 
 import org.example.game.Board;
 import org.example.game.Cell;
+import org.example.game.Move;
+import org.example.game.Player;
 
 public class TicTacToeBoard extends Board {
     public String[][] cells = new String[3][3];
@@ -10,8 +12,13 @@ public class TicTacToeBoard extends Board {
         return cells[row][col];
     }
 
-    public void setCell(String symbol, Cell cell) {
+    public void setCell(Cell cell, String symbol) {
         cells[cell.getRow()][cell.getCol()] = symbol;
+    }
+
+    @Override
+    public void move(Move move) {
+        setCell(move.getCell(), move.getPlayer().symbol());
     }
 
     @Override

@@ -1,10 +1,10 @@
 package org.example.game;
 
-public class GameResult {
+public class GameState {
     public boolean isOver;
     String winner;
 
-    public GameResult(boolean isOver, String winner) {
+    public GameState(boolean isOver, String winner) {
         this.isOver = isOver;
         this.winner = winner;
     }
@@ -15,5 +15,9 @@ public class GameResult {
                 "isOver=" + isOver +
                 ", winner='" + winner + '\'' +
                 '}';
+    }
+
+    public String getWinner() {
+        return winner;
     }
 }
